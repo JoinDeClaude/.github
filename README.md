@@ -4,7 +4,7 @@
 
 An independent, voluntary boycott of Claude. Choose alternative AI tools, make one pledge, share your choice and give other people an easy way to participate.
 
-[Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [GitHub badges](https://joindeclaude.com/#badges) · [MITNC-1.0](LICENSE)
+[Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [GitHub badges](https://joindeclaude.com/#badges) · [Follow @JoinDeClaude on X](https://x.com/JoinDeClaude) · [MITNC-1.0](LICENSE)
 
 [![Claude-Free](https://joindeclaude.com/badges/claude-free.svg)](https://joindeclaude.com/)
 [![DeClaude Participant](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/)
@@ -91,4 +91,5 @@ This public repository maintains the official organization profile, project docu
 Questions, corrections or suggestions? Use [contact@joindeclaude.com](mailto:contact@joindeclaude.com).
 
 **Website:** [joindeclaude.com](https://joindeclaude.com/)  
-**Organization:** [github.com/JoinDeClaude](https://github.com/JoinDeClaude)
+**Organization:** [github.com/JoinDeClaude](https://github.com/JoinDeClaude)  
+**X:** [@JoinDeClaude](https://x.com/JoinDeClaude)
