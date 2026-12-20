@@ -4,7 +4,7 @@
 
 DeClaude is an independent, voluntary boycott of Claude. We choose alternative AI tools and make that choice visible.
 
-**[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get a GitHub badge](https://joindeclaude.com/#badges)
+**[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get a GitHub badge](https://joindeclaude.com/#badges) · [Follow on X](https://x.com/JoinDeClaude)
 
 ## One pledge. Two commitments.
 
@@ -35,4 +35,4 @@ Our original repository materials are licensed under [MITNC-1.0 (MIT + NO CLAUDE
 
 Participation is peaceful. No harassment, threats or impersonation. DeClaude is not affiliated with any AI provider.
 
-[joindeclaude.com](https://joindeclaude.com/) · [contact@joindeclaude.com](mailto:contact@joindeclaude.com)
+[joindeclaude.com](https://joindeclaude.com/) · [@JoinDeClaude on X](https://x.com/JoinDeClaude) · [contact@joindeclaude.com](mailto:contact@joindeclaude.com)
