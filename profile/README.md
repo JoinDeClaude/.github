@@ -36,3 +36,5 @@ Our original repository materials are licensed under [MITNC-1.0 (MIT + NO CLAUDE
 Participation is peaceful. No harassment, threats or impersonation. DeClaude is not affiliated with any AI provider.
 
 [joindeclaude.com](https://joindeclaude.com/) · [@JoinDeClaude on X](https://x.com/JoinDeClaude) · [contact@joindeclaude.com](mailto:contact@joindeclaude.com)
+
+[Take the Claude-Free Challenge](https://joindeclaude.com/#challenge) · [Browse the Migration Kit](https://joindeclaude.com/#migration)
