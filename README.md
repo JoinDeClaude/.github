@@ -4,10 +4,9 @@
 
 An independent, voluntary boycott of Claude. Choose alternative AI tools, make one pledge, share your choice and give other people an easy way to participate.
 
-[Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [GitHub badges](https://joindeclaude.com/#badges) · [Follow @JoinDeClaude on X](https://x.com/JoinDeClaude) · [MITNC-1.0](LICENSE)
+[Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [DeClaude Badge](https://joindeclaude.com/#badges) · [Follow @JoinDeClaude on X](https://x.com/JoinDeClaude) · [MITNC-1.0](LICENSE)
 
-[![Claude-Free](https://joindeclaude.com/badges/claude-free.svg)](https://joindeclaude.com/)
-[![DeClaude Participant](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/)
+[![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 
 ## What is DeClaude?
 
@@ -24,41 +23,25 @@ Read the [original announcement](https://www.anthropic.com/news/expanding-safegu
 ## How to join
 
 1. Visit [joindeclaude.com](https://joindeclaude.com/#pledge).
-2. Click **Join #DeClaude** to make a single pledge: choose to be Claude-free and switch away from Claude wherever you currently use it.
+2. Click **Join #DeClaude** to make a single pledge: choose alternatives to Claude and switch away from Claude wherever you currently use it.
 3. Download a share card or copy the statement for your own post.
-4. If you maintain a project, add one of the badges below to your README.
+4. If you maintain a project, add the DeClaude Badge to your README.
 
 No name, email or account is required to pledge. Participation is voluntary; no financial contribution is required.
 
-## GitHub badges
+## DeClaude Badge
 
-Choose the statement that fits your project. Copy the Markdown into your README or documentation. Both badges link to the public pledge.
+Show your voluntary choice to use alternatives to Claude. Copy this one line into your README or documentation. The badge links to the official DeClaude badge toolkit.
 
-### Claude-Free
-
-For projects that choose not to use Claude.
-
-[![Claude-Free](https://joindeclaude.com/badges/claude-free.svg)](https://joindeclaude.com/)
+[![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 
 ```markdown
-[![Claude-Free](https://joindeclaude.com/badges/claude-free.svg)](https://joindeclaude.com/)
-```
-
-[SVG source](claude-free.svg)
-
-### DeClaude
-
-For projects and individuals who support the voluntary boycott.
-
-[![DeClaude Participant](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/)
-
-```markdown
-[![DeClaude Participant](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/)
+[![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 ```
 
 [SVG source](declaude.svg)
 
-A badge is a statement of choice, not a verification that a project has never used Claude. Adding a badge does not change or replace your own license. Previously published badge links remain available for compatibility.
+A badge is a statement of choice, not a verification that a project has never used Claude. Adding a badge does not change or replace your own license. Previously published badge URLs remain available for compatibility.
 
 ## Live pledge counter and privacy
 
@@ -103,4 +86,4 @@ Questions, corrections or suggestions? Use [contact@joindeclaude.com](mailto:con
 **Organization:** [github.com/JoinDeClaude](https://github.com/JoinDeClaude)  
 **X:** [@JoinDeClaude](https://x.com/JoinDeClaude)
 
-[Take the Claude-Free Challenge](https://joindeclaude.com/#challenge) · [Browse the Migration Kit](https://joindeclaude.com/#migration)
+[Take the DeClaude Challenge](https://joindeclaude.com/#challenge) · [Browse the DeClaude Migration Kit](https://joindeclaude.com/#migration)
