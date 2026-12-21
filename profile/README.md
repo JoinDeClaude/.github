@@ -4,30 +4,26 @@
 
 DeClaude is an independent, voluntary boycott of Claude. We choose alternative AI tools and make that choice visible.
 
-**[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get a GitHub badge](https://joindeclaude.com/#badges) · [Follow on X](https://x.com/JoinDeClaude)
+**[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get the DeClaude Badge](https://joindeclaude.com/#badges) · [Follow on X](https://x.com/JoinDeClaude)
 
 ## One pledge. Two commitments.
 
-- Choose to be Claude-free.
+- Choose alternatives to Claude.
 - Switch away from Claude where you currently use it.
 
 Join with a single click. No account, name or email is required. The live tally counts anonymous browser pledges, not verified unique people.
 
-## Make your choice visible
+## DeClaude Badge
 
-[![Claude-Free](https://joindeclaude.com/badges/claude-free.svg)](https://joindeclaude.com/) — For projects choosing not to use Claude.
+[![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 
-```markdown
-[![Claude-Free](https://joindeclaude.com/badges/claude-free.svg)](https://joindeclaude.com/)
-```
-
-[![DeClaude Participant](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/) — Show voluntary support for DeClaude.
+Show your voluntary choice to use alternatives to Claude. Copy this Markdown into your project README:
 
 ```markdown
-[![DeClaude Participant](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/)
+[![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 ```
 
-A badge is voluntary and does not change your project's license.
+A badge is voluntary; it does not verify tool usage or change your project's license. Previously published badge URLs remain available for compatibility.
 
 ## Community links
 
@@ -46,4 +42,4 @@ Participation is peaceful. No harassment, threats or impersonation. DeClaude is 
 
 [joindeclaude.com](https://joindeclaude.com/) · [@JoinDeClaude on X](https://x.com/JoinDeClaude) · [contact@joindeclaude.com](mailto:contact@joindeclaude.com)
 
-[Take the Claude-Free Challenge](https://joindeclaude.com/#challenge) · [Browse the Migration Kit](https://joindeclaude.com/#migration)
+[Take the DeClaude Challenge](https://joindeclaude.com/#challenge) · [Browse the DeClaude Migration Kit](https://joindeclaude.com/#migration)
