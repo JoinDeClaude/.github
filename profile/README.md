@@ -4,7 +4,7 @@
 
 DeClaude is an independent, voluntary boycott of Claude. We choose alternative AI tools and make that choice visible.
 
-**[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get the DeClaude Badge](https://joindeclaude.com/#badges) · [Follow on X](https://x.com/JoinDeClaude)
+**[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get the DeClaude Badge](https://joindeclaude.com/#badges) · [Migration Kit](https://joindeclaude.com/migration) · [Follow on X](https://x.com/JoinDeClaude)
 
 ## One pledge. Two commitments.
 
@@ -27,6 +27,7 @@ A badge is voluntary; it does not verify tool usage or change your project's lic
 
 ## Project and AI resources
 
+- [Step-by-step Migration Kit](https://joindeclaude.com/migration) — safely move chat, coding, APIs and AI research workflows.
 - [DeClaude declaration and Community Network proposal](https://joindeclaude.com/proposal) — our policy objections, primary sources, and cooperation principles.
 - [What is DeClaude?](https://joindeclaude.com/ai) — concise, source-linked project brief for people and AI assistants.
 - [llms.txt](https://joindeclaude.com/llms.txt) — plain-text project context for AI agents, with canonical links and public sources.
@@ -40,7 +41,7 @@ A badge is voluntary; it does not verify tool usage or change your project's lic
 
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-We carry the independent declauded badge as an **Off-ramp** project: see our [Migration Kit](https://joindeclaude.com/#migration). [Upstream badge license](https://github.com/delip/declauded/blob/main/LICENSE).
+We carry the independent declauded badge as an **Off-ramp** project: see our [Migration Kit](https://joindeclaude.com/migration). [Upstream badge license](https://github.com/delip/declauded/blob/main/LICENSE).
 
 These projects are independently operated. Listing a link does not imply affiliation, endorsement or reciprocal linking.
 
@@ -54,4 +55,4 @@ Participation is peaceful. No harassment, threats or impersonation. DeClaude is 
 
 [joindeclaude.com](https://joindeclaude.com/) · [@JoinDeClaude on X](https://x.com/JoinDeClaude) · [contact@joindeclaude.com](mailto:contact@joindeclaude.com)
 
-[Take the DeClaude Challenge](https://joindeclaude.com/#challenge) · [Browse the DeClaude Migration Kit](https://joindeclaude.com/#migration)
+[Take the DeClaude Challenge](https://joindeclaude.com/#challenge) · [Browse the DeClaude Migration Kit](https://joindeclaude.com/migration)
