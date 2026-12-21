@@ -4,7 +4,7 @@
 
 An independent, voluntary boycott of Claude. Choose alternative AI tools, make one pledge, share your choice and give other people an easy way to participate.
 
-[Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [DeClaude Badge](https://joindeclaude.com/#badges) · [Follow @JoinDeClaude on X](https://x.com/JoinDeClaude) · [MITNC-1.0](LICENSE)
+[Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [DeClaude Badge](https://joindeclaude.com/#badges) · [Migration Kit](https://joindeclaude.com/migration) · [Follow @JoinDeClaude on X](https://x.com/JoinDeClaude) · [MITNC-1.0](LICENSE)
 
 [![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 
@@ -62,6 +62,7 @@ MITNC-1.0 is a **custom source-available license**, not standard MIT or OSI-appr
 
 ## Project and AI resources
 
+- [Step-by-step Migration Kit](https://joindeclaude.com/migration) — export your work, move chat and coding workflows, migrate API integrations, and choose open-weight research models.
 - [DeClaude declaration and Community Network proposal](https://joindeclaude.com/proposal) — our policy objections, primary sources, and cooperation principles.
 - [What is DeClaude?](https://joindeclaude.com/ai) — concise, source-linked project brief for people and AI assistants.
 - [llms.txt](https://joindeclaude.com/llms.txt) — plain-text project context for AI agents, with canonical links and public sources.
@@ -75,7 +76,7 @@ MITNC-1.0 is a **custom source-available license**, not standard MIT or OSI-appr
 
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-We carry the independent declauded badge as an **Off-ramp** project: see our [Migration Kit](https://joindeclaude.com/#migration). [Upstream badge license](https://github.com/delip/declauded/blob/main/LICENSE).
+We carry the independent declauded badge as an **Off-ramp** project: see our [Migration Kit](https://joindeclaude.com/migration). [Upstream badge license](https://github.com/delip/declauded/blob/main/LICENSE).
 
 These projects are independently operated. Listing a link does not imply affiliation, endorsement or reciprocal linking.
 
@@ -98,4 +99,4 @@ Questions, corrections or suggestions? Use [contact@joindeclaude.com](mailto:con
 **Organization:** [github.com/JoinDeClaude](https://github.com/JoinDeClaude)  
 **X:** [@JoinDeClaude](https://x.com/JoinDeClaude)
 
-[Take the DeClaude Challenge](https://joindeclaude.com/#challenge) · [Browse the DeClaude Migration Kit](https://joindeclaude.com/#migration)
+[Take the DeClaude Challenge](https://joindeclaude.com/#challenge) · [Browse the DeClaude Migration Kit](https://joindeclaude.com/migration)
