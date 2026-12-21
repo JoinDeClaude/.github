@@ -93,3 +93,5 @@ Questions, corrections or suggestions? Use [contact@joindeclaude.com](mailto:con
 **Website:** [joindeclaude.com](https://joindeclaude.com/)  
 **Organization:** [github.com/JoinDeClaude](https://github.com/JoinDeClaude)  
 **X:** [@JoinDeClaude](https://x.com/JoinDeClaude)
+
+[Take the Claude-Free Challenge](https://joindeclaude.com/#challenge) · [Browse the Migration Kit](https://joindeclaude.com/#migration)
