@@ -77,6 +77,15 @@ The license grants MIT-style permissions subject to exclusions concerning Anthro
 
 MITNC-1.0 is a **custom source-available license**, not standard MIT or OSI-approved open source. It does not guarantee that any crawler or AI company will comply. Third-party material remains governed by its existing terms.
 
+## Community links
+
+- [Dump Claude](https://dumpclaude.com/) — An independent campaign collecting self-reported Claude subscription cancellations.
+- [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc) — A source-available MIT-style license template excluding Anthropic; not the standard MIT License.
+
+These projects are independently operated. Listing a link does not imply affiliation, endorsement or reciprocal linking.
+
+Maintain a related initiative? [Suggest a community link](mailto:contact@joindeclaude.com?subject=Community%20link%20suggestion). See also the [community links directory](https://joindeclaude.com/#community-links).
+
 ## Community principles
 
 - Voluntary, peaceful participation and respectful disagreement.
