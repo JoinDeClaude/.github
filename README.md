@@ -60,10 +60,22 @@ The license grants MIT-style permissions subject to exclusions concerning Anthro
 
 MITNC-1.0 is a **custom source-available license**, not standard MIT or OSI-approved open source. It does not guarantee that any crawler or AI company will comply. Third-party material remains governed by its existing terms.
 
+## Project and AI resources
+
+- [DeClaude declaration and Community Network proposal](https://joindeclaude.com/proposal) — our policy objections, primary sources, and cooperation principles.
+- [What is DeClaude?](https://joindeclaude.com/ai) — concise, source-linked project brief for people and AI assistants.
+- [llms.txt](https://joindeclaude.com/llms.txt) — plain-text project context for AI agents, with canonical links and public sources.
+
 ## Community links
 
 - [Dump Claude](https://dumpclaude.com/) — An independent campaign collecting self-reported Claude subscription cancellations.
 - [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc) — A source-available MIT-style license template excluding Anthropic; not the standard MIT License.
+
+- [declauded](https://github.com/delip/declauded) — an independent badge project and public directory of projects that exclude Anthropic or help users move away from Claude.
+
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+We carry the independent declauded badge as an **Off-ramp** project: see our [Migration Kit](https://joindeclaude.com/#migration). [Upstream badge license](https://github.com/delip/declauded/blob/main/LICENSE).
 
 These projects are independently operated. Listing a link does not imply affiliation, endorsement or reciprocal linking.
 
