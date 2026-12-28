@@ -6,6 +6,8 @@ DeClaude is an independent, voluntary boycott of Claude. We choose alternative A
 
 **[Join the pledge](https://joindeclaude.com/#pledge)** · [Share your card](https://joindeclaude.com/#share) · [Get the DeClaude Badge](https://joindeclaude.com/#badges) · [Migration Kit](https://joindeclaude.com/migration) · [Follow on X](https://x.com/JoinDeClaude)
 
+**[☕ Buy Me a Coffee](https://buymeacoffee.com/indieprojects)** — optional support for Independent Projects Studio.
+
 ## One pledge. Two commitments.
 
 - Choose alternatives to Claude.
