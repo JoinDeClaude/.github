@@ -82,6 +82,10 @@ These projects are independently operated. Listing a link does not imply affilia
 
 Maintain a related initiative? [Suggest a community link](mailto:contact@joindeclaude.com?subject=Community%20link%20suggestion). See also the [community links directory](https://joindeclaude.com/#community-links).
 
+## Support the project
+
+If DeClaude is useful to you, [buy us a coffee](https://buymeacoffee.com/indieprojects) through Independent Projects Studio. Contributions are voluntary and support the creator’s wider software and community project portfolio. No payment is required to participate.
+
 ## Community principles
 
 - Voluntary, peaceful participation and respectful disagreement.
