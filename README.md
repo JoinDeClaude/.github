@@ -6,6 +6,8 @@ An independent, voluntary boycott of Claude. Choose alternative AI tools, make o
 
 [Join the pledge](https://joindeclaude.com/#pledge) · [Share your choice](https://joindeclaude.com/#share) · [DeClaude Badge](https://joindeclaude.com/#badges) · [Migration Kit](https://joindeclaude.com/migration) · [Follow @JoinDeClaude on X](https://x.com/JoinDeClaude) · [MITNC-1.0](LICENSE)
 
+**[☕ Buy Me a Coffee](https://buymeacoffee.com/indieprojects)** — optional support for Independent Projects Studio.
+
 [![DeClaude](https://joindeclaude.com/badges/declaude.svg)](https://joindeclaude.com/#badges)
 
 ## What is DeClaude?
